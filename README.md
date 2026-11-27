@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Ranjan Kumar G 👋</h1>
+<h1 align="center">Hi, I'm Ranjan Kumar G </h1>
 <h3 align="center">Machine Learning Engineer | Computer Vision • Generative AI • LLMs & RAG</h3>
 
 <p align="center">
