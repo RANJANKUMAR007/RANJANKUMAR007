@@ -6,10 +6,21 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ranjan-kumar-g-621692398"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:ranjanjacksparrow@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Entry--Level%20Roles-blueviolet?style=for-the-badge" alt="Open to work"/>
+  <a href="https://www.linkedin.com/in/ranjan-kumar-g-621692398" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/RANJANKUMAR007" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-RANJANKUMAR007-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:ranjanjacksparrow@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Chennai,Tamil+Nadu" target="_blank">
+    <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ranjan-kumar-g-621692398" target="_blank">
+    <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Entry--Level%20Roles-blueviolet?style=for-the-badge" alt="Open to work"/>
+  </a>
 </p>
 
 ---
@@ -159,7 +170,16 @@ Competed in 24-hour hackathons, building and shipping web/app-based and ML-based
 
 I'm actively looking for **ML / AI Engineer internships and entry-level opportunities** and I'm open to relocation across India and remote roles.
 
-📫 **Email:** ranjanjacksparrow@gmail.com
-🔗 **LinkedIn:** [linkedin.com/in/ranjan-kumar-g-621692398](https://www.linkedin.com/in/ranjan-kumar-g-621692398)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ranjan-kumar-g-621692398" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-ranjan--kumar--g-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:ranjanjacksparrow@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-ranjanjacksparrow@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/RANJANKUMAR007" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-RANJANKUMAR007-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 <p align="center"><i>⭐ If you like my work, feel free to star a repo. Thanks for visiting!</i></p>
